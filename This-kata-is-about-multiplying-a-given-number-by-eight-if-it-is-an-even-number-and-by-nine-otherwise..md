@@ -24,3 +24,8 @@ function multiplyByEightOrNine(num) {
 console.log(multiplyByEightOrNine(4));  // Outputs: 32
 console.log(multiplyByEightOrNine(5));  // Outputs: 45
 
+Other: 
+function simpleMultiplication(n) {
+    return n * (n % 2 ? 9 : 8);
+}
+
